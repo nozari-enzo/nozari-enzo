@@ -9,7 +9,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Sou estudante do 5º semestre de **Análise e Desenvolvimento de Sistemas** no **Senac RS** e atuo como **Estagiário no Setor de Sistemas da PUCRS**.
+Sou estudante do 6º semestre de **Análise e Desenvolvimento de Sistemas** no **Senac RS** e atuo como **Estagiário no Setor de Sistemas da PUCRS**.
 
 Atualmente, meu foco principal é o desenvolvimento backend com **Java** e o ecossistema **Spring**, atuando na manutenção de sistemas, arquitetura de microsserviços, testes unitários e práticas de DevOps. Possuo também bagagem sólida em desenvolvimento Web e JavaScript.
 
@@ -26,10 +26,6 @@ Atualmente, meu foco principal é o desenvolvimento backend com **Java** e o eco
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Frontend & Web
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### DevOps, Testes & Controle de Versão
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
